@@ -604,6 +604,10 @@
 
 <details>
 <summary><h4>💡 Pre-Print Papers</h4></summary>
+
+* **[arXiv 2026]** ***VGI-Bench:*** *Probing Visual Intelligence in Video Generation Models*<br>
+[![Paper](https://img.shields.io/badge/Paper-PDF-red?style=for-the-badge)](https://arxiv.org/abs/2608.19583) [![Project Page](https://img.shields.io/badge/Project-Page-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hexuan21.github.io/VGI-Bench/)
+
 </details>
 
 </details>
